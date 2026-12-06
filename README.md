@@ -42,6 +42,11 @@ php -r "unlink('composer-setup.php');"`
    Comando con php artisan:
 
    Aggiungere attributi
+
+4. ## Migration
+   Creare file migration per definire gli attributi nel database:
+
+   **php artisan make:migration create_(nome-tabella)_table **
    
 
       
