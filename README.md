@@ -47,6 +47,13 @@ php -r "unlink('composer-setup.php');"`
    Creare file migration per definire gli attributi nel database:
 
    `php artisan make:migration create_(nome-tabella)_table`
+
+   Scrivere attributi in base alla classe model.
+
+   Caricare le migration:
+
+   `php artisan migrate`
+
    
 
       
