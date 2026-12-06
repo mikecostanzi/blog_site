@@ -37,9 +37,11 @@ php -r "unlink('composer-setup.php');"`
 
    Create new project: `composer create-project laravel/laravel ProjectName` or visit link for Laravel Documentation: [click here](https://laravel.com/docs/13.x/installation)
 3. ## Model
-   Aggiungere classe model Blog.php
+   Creare classe model Blog.php
    
    Comando con php artisan:
+
+   Aggiungere attributi
    
 
       
